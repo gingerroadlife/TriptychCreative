@@ -1,3 +1,9 @@
+/* Make the background black*/
+body {
+    background-color: rgb(0,0,0);
+    color: black;
+}
+
 /* Style the video: 100% width and height to cover the entire window */
 #myVideo {
   width: 100%;
