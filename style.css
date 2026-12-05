@@ -17,9 +17,9 @@ html body {
 
 /* Empty button container*/
 .mainpageBtn  {
-  background: transparent;
+  background: none !important;
   border: none !important;
-  color: transparent;
+  color: none !important;
   outline: none;
   cursor: pointer;
   width: 100px;   /* set size so it’s clickable */

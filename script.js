@@ -1,5 +1,5 @@
 <script>
     function mainpageFunction() {
-        window.location.href = "mainpage.html";
+        window.location.href = "mainPage.html";
     }
 </script>
