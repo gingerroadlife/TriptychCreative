@@ -19,6 +19,7 @@ html body {
 .mainpageBtn  {
   background: transparent;
   border: none !important;
+  bottom: 33%;
   color: transparent;
   outline: none;
   cursor: pointer;
