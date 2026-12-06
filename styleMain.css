@@ -1,38 +1,224 @@
+/* Bringing in the VT323 font from Google Fonts */
+@font-face {
+  font-family: 'VT323';
+  src: url('VT323-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
 /* Set height of body and the document to 100% to enable "full page tabs" */
 body, html {
+font-family: 'VT323', monospace;
+font-size: 24px;
   height: 100%;
   margin: 0;
-  font-family: Arial;
-  background-color: black;
+  background-color: #121212;
   color: #fff;
+}
+
+footer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 72px;
+  flex-shrink: 0;
+  margin-top: auto;
+  overflow: hidden;
+  background-color: #121212;
 }
 
 /* Style tab links */
 .tablink {
-  background-color: #555;
+  background-color: #704BB3;
   color: white;
   float: left;
   border: none;
   outline: none;
   cursor: pointer;
   padding: 14px 16px;
-  font-size: 17px;
-  width: 25%;
+  font-size: 24px;
+  width: calc(100% / 3); /* Three equal tabs */
+  justify-content: center;
+  text-align: center;
+  font-family: 'VT323', monospace;
 }
 
 .tablink:hover {
-  background-color: #777;
+  background-color: #9E2987;
 }
 
 /* Style the tab content (and add height:100% for full page content) */
 .tabcontent {
   color: white;
   display: none;
-  padding: 100px 20px;
+  padding: 100px 20px 0;
   height: 100%;
 }
 
-#Home {background-color: red;}
-#Experience {background-color: green;}
-#Contact {background-color: blue;}
-#About {background-color: orange;}
+#Experience {background-color: #121212;}
+#Contact {background-color: #121212;}
+#About {background-color: #121212}
+
+
+
+/* Header video */
+#headerVideo {
+    width: 100%;
+    object-fit: contain;
+    background-color: #121212;
+    color: #fff;
+    display: block;
+}
+
+/* Footer video */
+#footerVideo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background-color: #121212;
+    color: #fff;
+    display: block;
+}
+
+footer p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 12px;
+  text-align: center;
+}
+
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;          /* Allow items to wrap to new rows */
+  gap: 0px;                /* Space between items */
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.flex-item {
+  flex: 0 0 calc(100% / 3);      /* Fixed width = 1/3 of container */
+  box-sizing: border-box;
+  background: #121212;
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #9E2987;
+}
+
+@media (max-width: 600px) {
+  .flex-item {
+    flex: 0 0 50%; /* Two per row */
+  }
+}
+@media (max-width: 400px) {
+  .flex-item {
+    flex: 0 0 100%; /* One per row */
+  }
+}
+
+
+* {box-sizing:border-box}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+  container-type: inline-size;
+}
+
+/* Hide the images by default */
+.mySlides1, .mySlides2, .mySlides3, .mySlides4, .mySlides5, .mySlides6, .mySlides7, .mySlides8, .mySlides9 {
+  display: none;
+}
+
+/* Next & previous buttons */
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: auto;
+  padding: clamp(6px, 2.5cqi, 18px);
+  color: white;
+  font-weight: bold;
+  font-size: clamp(10px, 5cqi, 30px);
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+/* Position the "next button" to the right */
+.prev {
+  left: 0;
+}
+
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+  background-color: #9E2987;
+}
+
+/* Caption text */
+.text {
+    font-family: 'Arial', sans-serif;
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 2.0s;
+}
+
+@keyframes fade {
+  from {opacity: .5}
+  to {opacity: 1}
+}
+
+.fancy-frame {
+  border: 5px solid #3498db;
+  padding: 10px;
+  margin: 20px;
+  animation: frame-colors 5s linear infinite;
+}
+
+@keyframes frame-colors {
+  0%, 100% {
+    border-color: #3498db;
+    box-shadow: 0 0 10px #3498db;
+  }
+  33% {
+    border-color: #704BB3;
+    box-shadow: 0 0 10px #704BB3;
+  }
+  66% {
+    border-color: #9E2987;
+    box-shadow: 0 0 10px #9E2987;
+  }
+}
