@@ -29,7 +29,8 @@ html body {
 
 
 #mainpageBtn:hover {
-  background: #ddd;
+  background: rgb(175, 109, 196);
+  opacity: 0.5;
   color: black;
 }
 

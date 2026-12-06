@@ -8,10 +8,10 @@ const hotspot = document.getElementById('mainpageBtn');
 
 // Target coordinates relative to the ACTUAL video picture (0.0 to 1.0)
 const target = {
-  x: 0.43,      // 65% from the left edge of the video picture
-  y: 0.63,      // 42% from the top edge of the video picture
-  width: 0.15,  // 10% of the video picture's width
-  height: 0.10  // 12% of the video picture's height
+  x: 0.4465,      // 65% from the left edge of the video picture
+  y: 0.641,      // 42% from the top edge of the video picture
+  width: 0.124,  // 10% of the video picture's width
+  height: 0.085  // 12% of the video picture's height
 };
 
 function updateHotspotPosition() {
