@@ -27,7 +27,7 @@ html body {
 }
 
 
-#mainpageBtn:hover {
+.mainpageBtn:hover {
   background: #ddd;
   color: black;
 }
