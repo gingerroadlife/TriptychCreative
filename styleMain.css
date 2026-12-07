@@ -210,6 +210,10 @@ footer {
 
 
 /* Header video */
+video {
+  pointer-events: none;
+}
+
 #headerVideo {
   width: 100%;
   height: clamp(120px, 25vw, 360px);
